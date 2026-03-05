@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    object-fit: cover;
+    width: 100%;
+}
+
+.computer{
+    width: 400px;
+    height: 325px;
+    object-fit: contain;
+    margin-bottom: 10px;
+
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+}
+
+
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1120px;
+    width: 72%;
+    margin: 40px auto;
+
+}
+
+
+article{
+    border: 1px solid #999999;
+    width: 400px;
+    margin: 10px 0;
+    padding: 20px;
+    border-radius: 3px;
+}
+
+
+
+h2{
+    font-size: 24px;
+}
+
+.lenovo{
+    margin-bottom: 10px;
+}
+
+.price{
+    color: #b12704;
+    margin-bottom: 20px;
+}
+
+.features{
+    background-color: #ebebeb;
+    padding: 20px;
+    margin-bottom: 20px;
+    list-style-type: none;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.add{
+    color: #7c3cca;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 10px 10px 0px;
+    transition: 300ms;
+
+}
+
+.back{
+    font-size: 12px;
+    font-style: italic;
+    color: #000;
+    display: inline-block;
+    padding: 10px 10px 10px 0px
+}
+
+.add:hover{
+    text-decoration: underline;
+    color: #7c3cca;
+}
+
+
+
+

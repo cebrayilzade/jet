@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h2{
+    font-size: 20px;
+}
+
+section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin-inline: auto;
+    justify-content: center;
+}
+
+.visa{
+    width: 100px;
+    height: 35px;
+    margin-right: 20px;
+    margin-top: -10px;
+}
+
+.chip{
+    width: 50px;
+    margin-left: -5px;
+    padding-top: 35px;
+
+}
+
+article{
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 315px;
+    height: 200px;
+    padding-left: 15px;
+    padding-top: 20px;
+    color: white;
+}
+
+
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+article:first-child{
+    background-color: #8e44ad;
+}
+
+article:nth-child(2){
+    background-color: #009432;
+}
+
+article:nth-child(3){
+    background-color: #0652DD;
+}
+
+article:last-child{
+    background-color: #161617;
+}
